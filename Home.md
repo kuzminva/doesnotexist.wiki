@@ -6,7 +6,10 @@ You need Java and maven
 
 For quick build and run I recommend you to build a JAR with dependencies
 
+Build:
 mvn clean compile assembly:single
+
+Run:
 java -jar target/LuceneFieldDoesNotExist-1.0-SNAPSHOT-jar-with-dependencies.jar
 
 Output:
